@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\hp\desktop\programming fundamentals\evaluatemarks_c\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1743445502 source:c:\users\hp\desktop\programming fundamentals\c_programs\evaluatemarks_c\main.c
+	<stdio.h>
+	<stdlib.h>
+
